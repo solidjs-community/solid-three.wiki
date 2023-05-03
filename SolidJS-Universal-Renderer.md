@@ -5,8 +5,8 @@ the [SolidJS Playground](https://playground.solidjs.com/).
 Although a similar code transformation happens in React, the difference is that React generates code to
 construct a "virtual DOM" tree of regular objects, and then a _reconciler_ converts virtual DOM changes to
 actual DOM changes.  For React, the concept of rendering to a different target means switching to
-a different reconciler.  Since SolidJS has no virtual DOM, the generated code itself must somehow
-create code that can support runtime rendering for different targets,
+a different reconciler.  Since SolidJS has no virtual DOM, the code generation itself must
+create code that is "universal", with runtime rendering for different targets,
 whereas the "dom" rendering can be much more opinionated and specific.
 
 SolidJS copied the pattern from Vue, defining a small set of primitive operations needed for
