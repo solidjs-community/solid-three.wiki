@@ -20,4 +20,4 @@ assigning tags to match for each.  In this configuration, when the Babel plugin 
 (e.g. `div` or `mesh`, always lower camelCase), it simply decides which renderer to use for creating
 that object.
 
-_TODO: sample code, reference links to SolidJS docs, etc._
+_TODO: sample code, reference links to SolidJS docs, CHANGELOG, & implementation, links to `dom-expressions`,  etc._
