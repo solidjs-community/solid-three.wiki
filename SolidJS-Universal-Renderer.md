@@ -6,7 +6,12 @@ Although a similar code transformation happens in React, the difference is that 
 construct a "virtual DOM" tree of regular objects, and then a _reconciler_ converts virtual DOM changes to
 actual DOM changes.  For React, the concept of rendering to a different target means switching to
 a different reconciler.  Since SolidJS has no virtual DOM, the generated code itself must somehow
-create different code for different targets.
+create code that can support runtime rendering for different targets,
+whereas the "dom" rendering can be much more opinionated and specific.
+
+SolidJS copied the pattern from Vue, defining a small set of primitive operations needed for
+building any sort of tree-like structure as required for user interfaces... "create object",
+"add/remove child", "set/remove property", and so on.
 
 For many universal renderer use-cases, such as command-line interfaces or native UIs,
 the SolidJS Babel plugin is simply configured to `generate: "universal"` with a particular module specifier,
@@ -21,3 +26,5 @@ assigning tags to match for each.  In this configuration, when the Babel plugin 
 that object.
 
 _TODO: sample code, reference links to SolidJS docs, CHANGELOG, & implementation, links to `dom-expressions`,  etc._
+
+_vite-plugin-inspect can be used to see the Babel plugin output, not visible in the playground for the universal renderer_
